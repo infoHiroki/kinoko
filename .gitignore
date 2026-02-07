@@ -1,0 +1,6 @@
+temp/
+logs/
+.claude/
+.DS_Store
+*.swp
+*~
